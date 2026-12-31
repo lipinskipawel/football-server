@@ -2,6 +2,10 @@ plugins {
     id("football-server.library-conventions")
 }
 
+dependencies {
+    implementation(libs.com.google.gson)
+}
+
 testing {
     suites {
         withType<JvmTestSuite> {
